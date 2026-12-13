@@ -8,7 +8,8 @@ Personal developer portfolio website presenting clean frontend engineering, resp
 
 ## 📷 Preview
 
-![Portfolio Screenshot](./screenshot.png)
+<img width="1896" height="857" alt="image" src="https://github.com/user-attachments/assets/bed8bc2b-4212-4c0b-a55c-e74333fd365e" />
+
 
 ---
 
